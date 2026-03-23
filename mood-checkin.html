@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+    <title>FlowZen - ¿Cómo te sientes?</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00CED1",
+                    },
+                    fontFamily: {
+                        "sans": ["Public Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#f8f6f6] text-slate-900 min-h-screen flex flex-col font-sans">
+    <main class="flex-1 flex flex-col max-w-md mx-auto w-full px-8 py-16 items-center justify-between">
+        <label class="p-8 bg-white rounded-3xl border-2 border-primary/50 bg-cyan-50 flex flex-col items-center gap-3 shadow-lg shadow-cyan-100 transition-all group">
+            <span class="text-4xl scale-110">😌</span>
+            <span class="text-sm font-bold text-primary">En calma</span>
+        </label>
+        <a href="wellness.html" class="block w-full py-5 bg-slate-900 text-white text-center rounded-2xl font-bold shadow-xl active:scale-95 transition-all text-lg">
+            Guardar estado
+        </a>
+    </main>
+</body>
+</html>

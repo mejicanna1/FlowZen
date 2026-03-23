@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+    <title>FlowZen - Bienestar</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00CED1",
+                        "wellness": "#10b981",
+                    },
+                    fontFamily: {
+                        "sans": ["Public Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .apple-shadow { box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04); }
+    </style>
+</head>
+<body class="bg-[#f8f6f6] text-slate-900 min-h-screen flex flex-col font-sans">
+    <header class="p-6 flex items-center justify-between max-w-md mx-auto w-full">
+        <a href="index.html" class="text-slate-400 hover:text-slate-600">
+            <span class="material-symbols-outlined">arrow_back_ios</span>
+        </a>
+        <h1 class="text-sm font-bold uppercase tracking-widest text-slate-400">Insights Salud y Foco</h1>
+        <div class="w-6"></div>
+    </header>
+
+    <main class="flex-1 max-w-md mx-auto w-full px-6 py-4 space-y-8 pb-32">
+        <!-- Steps Sync Card -->
+        <section class="bg-white p-7 rounded-3xl apple-shadow border border-emerald-50 relative overflow-hidden">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="size-10 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-500">
+                        <span class="material-symbols-outlined">directions_run</span>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-bold">Pasos Sincronizados</h2>
+                        <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">vía Google Fit</p>
+                    </div>
+                </div>
+                <span class="material-symbols-outlined text-slate-200">sync</span>
+            </div>
+            
+            <div class="flex flex-col items-center space-y-4">
+                <!-- Circular Progress Mockup -->
+                <div class="relative size-32 flex items-center justify-center">
+                    <svg class="size-full" viewBox="0 0 100 100">
+                        <circle class="text-slate-100" stroke-width="8" stroke="currentColor" fill="transparent" r="40" cx="50" cy="50" />
+                        <circle class="text-emerald-500" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="40.2" stroke-linecap="round" stroke="currentColor" fill="transparent" r="40" cx="50" cy="50" transform="rotate(-90 50 50)" />
+                    </svg>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                        <span class="text-2xl font-bold tracking-tighter">8,432</span>
+                        <span class="text-[9px] font-bold text-slate-400 uppercase">pasos</span>
+                    </div>
+                </div>
+                <p class="text-xs font-medium text-slate-500 text-center">¡Casi llegas! Te faltan <span class="text-emerald-600 font-bold">1,568 pasos</span> para tu meta de 10k.</p>
+            </div>
+        </section>
+
+        <!-- Mood Summary -->
+        <section class="bg-white p-6 rounded-3xl apple-shadow border border-slate-100 text-center">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-6">Tu estado hoy</h2>
+            <div class="text-6xl mb-4">😌</div>
+            <h3 class="text-xl font-bold mb-2">En calma</h3>
+            <p class="text-sm text-slate-500">Energía estable ideal para tareas complejas.</p>
+            <a href="mood-checkin.html" class="inline-block mt-6 text-primary font-bold text-sm bg-cyan-50 px-4 py-2 rounded-full">Actualizar</a>
+        </section>
+
+        <!-- Insights -->
+        <section class="grid grid-cols-2 gap-4">
+            <div class="bg-cyan-50 p-5 rounded-3xl space-y-3">
+                <span class="material-symbols-outlined text-primary">timer</span>
+                <p class="text-xs font-bold text-cyan-900 leading-tight">Meta de Enfoque</p>
+                <p class="text-[10px] text-cyan-700">80% completado</p>
+            </div>
+            <div class="bg-purple-50 p-5 rounded-3xl space-y-3">
+                <span class="material-symbols-outlined text-purple-500">auto_awesome</span>
+                <p class="text-xs font-bold text-purple-900 leading-tight">Peak de Energía</p>
+                <p class="text-[10px] text-purple-700">10:00 - 12:00</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Nav -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-xl border-t border-slate-100 pb-10 pt-4 px-8 z-50">
+        <div class="max-w-md mx-auto flex justify-between items-center">
+            <a class="flex flex-col items-center gap-1.5 text-slate-400" href="index.html">
+                <span class="material-symbols-outlined">home</span>
+            </a>
+            <a class="flex flex-col items-center gap-1.5 text-primary" href="#">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">analytics</span>
+            </a>
+            <a class="flex flex-col items-center gap-1.5 text-slate-400" href="subtasks.html">
+                <span class="material-symbols-outlined text-2xl">format_list_bulleted</span>
+            </a>
+            <a class="flex flex-col items-center gap-1.5 text-slate-400" href="settings.html">
+                <span class="material-symbols-outlined">settings</span>
+            </a>
+        </div>
+    </nav>
+</body>
+</html>

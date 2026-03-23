@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+    <title>FlowZen - Ajustes</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00CED1",
+                    },
+                    fontFamily: {
+                        "sans": ["Public Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .apple-shadow { box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04); }
+    </style>
+</head>
+<body class="bg-[#f8f6f6] text-slate-900 min-h-screen flex flex-col font-sans">
+    <header class="p-6 flex items-center justify-between max-w-md mx-auto w-full">
+        <a href="index.html" class="text-slate-400 hover:text-slate-600">
+            <span class="material-symbols-outlined">arrow_back_ios</span>
+        </a>
+        <h1 class="text-sm font-bold uppercase tracking-widest text-slate-400">Configuración</h1>
+        <div class="w-6"></div>
+    </header>
+
+    <main class="flex-1 max-w-md mx-auto w-full px-6 py-4 space-y-8 pb-32">
+        <!-- Health & Devices -->
+        <section class="space-y-4">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 px-2">Salud y Dispositivos</h2>
+            <div class="bg-white rounded-3xl border border-emerald-50 overflow-hidden apple-shadow">
+                <div class="p-5 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="size-10 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-600">
+                            <span class="material-symbols-outlined">directions_run</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold">Google Fit / Apple Health</p>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase">Sincronización activa</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-6 bg-emerald-500 rounded-full relative cursor-pointer">
+                        <div class="absolute right-1 top-1 size-4 bg-white rounded-full shadow-sm"></div>
+                    </div>
+                </div>
+                <div class="p-5 border-t border-slate-50 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="size-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
+                            <span class="material-symbols-outlined">watch</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold">Reloj Inteligente / Pulsera</p>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase">Pixel Watch conectado</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-6 bg-primary rounded-full relative cursor-pointer">
+                        <div class="absolute right-1 top-1 size-4 bg-white rounded-full shadow-sm"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FlowZen Commands -->
+        <section class="space-y-4">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 px-2">Asistentes de Voz</h2>
+            <div class="bg-white rounded-3xl border border-slate-100 divide-y divide-slate-50 overflow-hidden apple-shadow">
+                <div class="p-5 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="size-10 bg-slate-50 rounded-xl flex items-center justify-center text-slate-600">
+                            <span class="material-symbols-outlined">apple</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold">Atajos de Siri</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-6 bg-primary rounded-full relative cursor-pointer">
+                        <div class="absolute right-1 top-1 size-4 bg-white rounded-full shadow-sm"></div>
+                    </div>
+                </div>
+                <div class="p-5 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="size-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
+                            <span class="material-symbols-outlined">nest_echo_dot</span>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold">Amazon Alexa</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-6 bg-slate-200 rounded-full relative cursor-pointer">
+                        <div class="absolute left-1 top-1 size-4 bg-white rounded-full shadow-sm"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <button class="w-full py-5 bg-white text-rose-500 font-bold rounded-2xl border border-rose-100 shadow-sm active:bg-rose-50 transition-colors">
+            Cerrar Sesión
+        </button>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-xl border-t border-slate-100 pb-10 pt-4 px-8 z-50">
+        <div class="max-w-md mx-auto flex justify-between items-center">
+            <a class="flex flex-col items-center gap-1.5 text-slate-400" href="index.html">
+                <span class="material-symbols-outlined">home</span>
+            </a>
+            <a class="flex flex-col items-center gap-1.5 text-slate-400" href="subtasks.html">
+                <span class="material-symbols-outlined">format_list_bulleted</span>
+            </a>
+            <a class="flex flex-col items-center gap-1.5 text-slate-400" href="wellness.html">
+                <span class="material-symbols-outlined">analytics</span>
+            </a>
+            <a class="flex flex-col items-center gap-1.5 text-primary" href="settings.html">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">settings</span>
+            </a>
+        </div>
+    </nav>
+</body>
+</html>

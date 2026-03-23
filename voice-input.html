@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+    <title>FlowZen - Vaciar Mente</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00CED1",
+                    },
+                    fontFamily: {
+                        "sans": ["Public Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .waveform {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            height: 60px;
+        }
+        .bar {
+            width: 4px;
+            background-color: #00CED1;
+            border-radius: 4px;
+            animation: pulse 1s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { height: 10px; }
+            50% { height: 40px; }
+        }
+        .bar:nth-child(2) { animation-delay: 0.1s; }
+        .bar:nth-child(3) { animation-delay: 0.2s; }
+        .bar:nth-child(4) { animation-delay: 0.3s; }
+        .bar:nth-child(5) { animation-delay: 0.4s; }
+        .bar:nth-child(6) { animation-delay: 0.2s; }
+        .bar:nth-child(7) { animation-delay: 0.1s; }
+    </style>
+</head>
+<body class="bg-[#f8f6f6] text-slate-900 min-h-screen flex flex-col font-sans">
+    <main class="flex-1 flex flex-col max-w-md mx-auto w-full px-8 py-12 items-center justify-between">
+        <div class="w-full flex justify-between items-center">
+            <a href="index.html" class="text-slate-400 p-2 hover:text-slate-600">
+                <span class="material-symbols-outlined">close</span>
+            </a>
+            <h1 class="text-sm font-bold uppercase tracking-[0.2em] text-slate-400">Captura de voz</h1>
+            <div class="w-10"></div>
+        </div>
+
+        <div class="flex-1 flex flex-col items-center justify-center w-full space-y-12">
+            <div class="text-center space-y-4">
+                <p class="text-slate-400 font-medium">Escuchando...</p>
+                <h2 class="text-2xl font-bold text-slate-800 leading-tight">"Tengo que llamar a la gestoría mañana a primera hora..."</h2>
+            </div>
+
+            <div class="waveform">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+            <div class="relative flex items-center justify-center">
+                <div class="absolute w-32 h-32 bg-primary/10 rounded-full animate-ping"></div>
+                <div class="size-24 bg-primary rounded-full flex items-center justify-center shadow-2xl shadow-cyan-200 z-10">
+                    <span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1">mic</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full space-y-4">
+            <a href="voice-categorization.html" class="block w-full py-4 bg-slate-900 text-white text-center rounded-2xl font-bold shadow-xl active:scale-95 transition-all">
+                Finalizar captura
+            </a>
+            <button class="w-full py-4 text-slate-400 font-bold hover:text-slate-600">
+                Cancelar
+            </button>
+        </div>
+    </main>
+</body>
+</html>
